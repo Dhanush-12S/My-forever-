@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Forever ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Georgia,serif;
+ background:linear-gradient(140deg,#260817,#641b39,#170b25);
+ color:#fff0f5;text-align:center;min-height:100vh;
+}
+main{max-width:700px;margin:auto;padding:35px 20px}
+h1{font-size:38px;color:#ffb6cf}
+h2{color:#ffc2d8}
+p{line-height:1.8}
+.card{
+ background:#ffffff12;border:1px solid #ffffff30;
+ border-radius:22px;padding:25px;margin:25px 0;
+ box-shadow:0 10px 35px #0005;
+}
+button{
+ background:#e94c83;color:white;border:0;
+ padding:14px 25px;border-radius:30px;
+ font-size:16px;margin:10px;cursor:pointer;
+}
+button:active{transform:scale(.96)}
+#letter{display:none;line-height:2}
+.heart{font-size:45px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+.timeline{border-left:2px solid #ff91b7;text-align:left;padding-left:20px}
+.timeline p{margin:22px 0}
+footer{padding:30px;color:#ffc2d8}
+</style>
+</head>
+<body>
+<main>
+<div class="heart">❤️</div>
+<h1>Our Little Forever</h1>
+<p>A little world made only for you, Nanu 🌹</p>
+
+<div class="card">
+<h2>Hey Nanu! 💌</h2>
+<p>I have something special to tell you...</p>
+<button onclick="openLetter()">Open Your Surprise ❤️</button>
+<div id="letter">
+<p>My Dear Nanu,</p>
+<p>You are one of the most beautiful parts of my life.
+Your smile makes my day brighter, and your presence
+makes everything feel special.</p>
+<p>I may not be perfect, but my feelings for you are real.
+I want to create countless memories with you.</p>
+<p>Thank you for being you. ❤️</p>
+<p>Forever yours,<br><b>Dhanush</b></p>
+</div>
+</div>
+
+<div class="card">
+<h2>Our Little Story ✨</h2>
+<div class="timeline">
+<p>🌸 <b>The Beginning</b><br>The day our story started.</p>
+<p>💕 <b>Beautiful Memories</b><br>Every little moment matters.</p>
+<p>🌹 <b>Today</b><br>Still choosing you, every day.</p>
+<p>💍 <b>Our Future</b><br>More memories waiting for us.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>A Promise For You 🤞</h2>
+<p>I promise to respect you, support you,
+make you smile and stand beside you.</p>
+<button onclick="alert('One promise, endless love! ❤️')">
+Tap for a Promise
+</button>
+</div>
+
+<div class="card">
+<h2>One Last Thing... 🥺</h2>
+<p>Nanu, will you keep making beautiful memories with me?</p>
+<button onclick="celebrate()">YES ❤️</button>
+<p id="result"></p>
+</div>
+
+<footer>Made with love by Dhanush ❤️<br>Our story, our forever.</footer>
+</main>
+
+<script>
+function openLetter(){
+ document.getElementById('letter').style.display='block';
+}
+function celebrate(){
+ document.getElementById('result').innerHTML=
+ 'Yay! Here is to our little forever! ❤️🌹✨';
+}
+</script>
+</body>
+</html>
